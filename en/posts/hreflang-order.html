@@ -332,7 +332,7 @@ function __loadLang(code,cb){
   if(__langBusy[code]){__langQueue[code].push(cb);return;}
   __langBusy[code]=true;__langQueue[code]=[cb];
   var s=document.createElement("script");
-  s.src=I18N_EXT_BASE+code+".js?v=20261127";s.async=true;
+  s.src=I18N_EXT_BASE+code+".js?v=20261203";s.async=true;
   function done(ok){
     if(!ok){I18N[code]=I18N.zh;
       (window.__i18nErrs=window.__i18nErrs||[]).push("langload:"+code);

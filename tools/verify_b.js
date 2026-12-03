@@ -125,8 +125,20 @@ for (const f of PAGES) {
 /* ---------- 5. sitemap ---------- */
 const sm = fs.readFileSync(path.join(W, 'sitemap.xml'), 'utf8');
 const lastmods = [...sm.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map(m => m[1]);
-const maxMtime = PAGES.map(f => fs.statSync(path.join(W, f)).mtime.toISOString().slice(0, 10)).sort().pop();
-chk('sitemap.xml', 'lastmod 不早于页面最新修改', lastmods.every(d => d >= maxMtime), 'lastmod=' + [...new Set(lastmods)].join(',') + ' 页面=' + maxMtime);
+/* 逐 URL 与其自身页面的修改日期比对：不应要求所有条目都跟最新页面同日期（会虚报未改动页面） */
+const BASE = 'https://wang-sunyang.github.io/';
+const stale = [];
+for (const m of sm.matchAll(/<loc>([^<]+)<\/loc>[\s\S]*?<lastmod>([^<]+)<\/lastmod>/g)) {
+  const loc = m[1], d = m[2];
+  if (!loc.startsWith(BASE)) continue;
+  let rel = loc.slice(BASE.length);
+  if (rel === '' || rel.endsWith('/')) rel += 'index.html';
+  const f = path.join(W, rel);
+  if (!fs.existsSync(f)) { stale.push(rel + '(缺文件)'); continue; }
+  const mt = fs.statSync(f).mtime.toISOString().slice(0, 10);
+  if (d < mt) stale.push(rel + ' lastmod=' + d + ' < 页面=' + mt);
+}
+chk('sitemap.xml', 'lastmod 不早于各自页面修改', stale.length === 0, stale.join('; ') || ('16 条逐条对账，日期=' + [...new Set(lastmods)].join(',')));
 chk('sitemap.xml', '404 未被收录', !sm.includes('404.html'), '');
 
 
@@ -165,7 +177,9 @@ chk('sitemap.xml', '404 未被收录', !sm.includes('404.html'), '');
 
 /* ---------- 7. R5 优化项守护（PWA / 无障碍选中态 / 结构化数据 / 强制配色 / 元信息同步） ---------- */
 {
-  const V = '20261127';
+  /* 版本号单一数据源：以 sw.js 的 VERSION 为准，升版后无需改测试 */
+  const V = (fs.readFileSync(path.join(W, 'sw.js'), 'utf8').match(/VERSION\s*=\s*"v(\d{8})"/) || [])[1];
+  if (!V) throw new Error('sw.js 缺少 VERSION="vYYYYMMDD"');
   for (const f of PAGES) {
     const h = fs.readFileSync(path.join(W, f), 'utf8');
 
@@ -289,7 +303,9 @@ chk('sitemap.xml', '404 未被收录', !sm.includes('404.html'), '');
   }
   const s6 = fs.readFileSync(path.join(W, 'sw.js'), 'utf8');
   chk('sw.js', 'R6 导航 3s 竞速超时', /function navTimeout\(/.test(s6) && s6.includes('navTimeout(3000)'), '');
-  chk('sw.js', 'R6 版本号已升版', s6.includes('"v20261127"'), '');
+  /* R6 引入 v20261127；之后任何升版（如 v20261203）都应视为"已升版"，不得锁死等值 */
+  const swV = (s6.match(/VERSION\s*=\s*"v(\d{8})"/) || [])[1] || '';
+  chk('sw.js', 'R6 版本号已升版', !!swV && swV >= '20261127', swV ? 'v' + swV : '缺 VERSION');
   chk('og-cover.jpg', 'R6 分享图已转 JPEG', fs.existsSync(path.join(W, 'og-cover.jpg')), '');
   for (const p of ['favicon-512.webp', 'favicon-192.webp', 'apple-touch-icon.webp']) {
     chk(p, 'R6 WebP 派生存在', fs.existsSync(path.join(W, p)), '');

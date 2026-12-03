@@ -462,6 +462,122 @@ def _assign(root, dotted, value):
             cur = arr[idx[0]]
 
 
+# ---------------------------------------------------------------- DRAFT 兜底
+# 状态机产出 DRAFT 后，必须真的产生后果，否则 DRAFT 只是一个标签：
+#   1) 有独立目录的语言（如 en/）→ 页面补 <meta name="robots" content="noindex">；
+#   2) 任何 hreflang / x-default 不得指向 DRAFT 语言；
+#   3) 只有本页全 LIVE 的语言才允许进入 hreflang 簇与 sitemap。
+# 站点语言以运行时切词为主（同一 URL），因此不往共享 URL 注入动态 noindex——
+# 那会把整页从索引里摘掉，属于误伤。noindex 只落在"语言独占 URL"上。
+NOINDEX_MARK = 'data-langctl="noindex"'
+NOINDEX_TAG = '<meta name="robots" content="noindex" %s>' % NOINDEX_MARK
+HREFLANG_RE = re.compile(r'<link[^>]+hreflang="([^"]+)"[^>]*>', re.I)
+HTML_RE = re.compile(r"\.html?$", re.I)
+
+
+def lang_draft_set(state_doc):
+    """整体状态不是 ALL_LIVE 的语言都算 DRAFT（保守：缺一页即算）。"""
+    langs = state_doc.get("langs", {})
+    return sorted(c for c, v in langs.items() if v.get("state") != "ALL_LIVE")
+
+
+def hreflang_cluster(state_doc):
+    """允许进入 hreflang 簇的语言：整体 ALL_LIVE，且按 site_order 输出（顺序冻结）。"""
+    live = set(c for c, v in state_doc.get("langs", {}).items() if v.get("state") == "ALL_LIVE")
+    order = [c for c in SITE_ORDER if c in live]
+    order += sorted(live - set(SITE_ORDER))
+    return [BASE] + [c for c in order if c != BASE]
+
+
+def draft_guard(repo, state_doc=None, states_path=None, apply=False, verbose=True):
+    """把 DRAFT 落地：独占 URL 补 noindex、hreflang 簇剔除 DRAFT、报告越界引用。
+
+    apply=False 只诊断不写盘（默认）；apply=True 才会补/撤 noindex 标记。
+    返回 (findings, changed_files)。
+    """
+    if state_doc is None:
+        if not states_path:
+            states_path = os.path.join(repo, "i18n", "lang_states.json")
+        with open(states_path, encoding="utf-8") as fh:
+            state_doc = json.load(fh)
+
+    draft = set(lang_draft_set(state_doc))
+    cluster = hreflang_cluster(state_doc)
+    findings = []
+    changed = []
+
+    # 1) hreflang 簇越界检查（含 x-default）
+    for root, _dirs, files in os.walk(repo):
+        if os.sep + ".git" in root or os.sep + "node_modules" in root:
+            continue
+        for name in files:
+            if not HTML_RE.search(name):
+                continue
+            fp = os.path.join(root, name)
+            src = open(fp, encoding="utf-8").read()
+            for tag in HREFLANG_RE.findall(src):
+                code = tag.strip()
+                if code.lower() == "x-default":
+                    continue
+                if code in draft:
+                    findings.append({"type": "DRAFT_IN_HREFLANG", "file": os.path.relpath(fp, repo),
+                                     "detail": "%s 为 DRAFT，仍在 hreflang 簇内" % code})
+
+    # 2) 独占 URL 的 noindex：只看"目录名恰为语言代码"的位置（如 en/）
+    for lang in sorted(draft):
+        loc_dir = os.path.join(repo, lang)
+        if not os.path.isdir(loc_dir):
+            continue
+        for root, _dirs, files in os.walk(loc_dir):
+            for name in files:
+                if not HTML_RE.search(name):
+                    continue
+                fp = os.path.join(root, name)
+                src = open(fp, encoding="utf-8").read()
+                if NOINDEX_MARK in src:
+                    continue
+                findings.append({"type": "DRAFT_NO_NOINDEX", "file": os.path.relpath(fp, repo),
+                                 "detail": "DRAFT 语言页面缺少 noindex"})
+                if apply:
+                    out = src.replace("</head>", "  " + NOINDEX_TAG + "\n</head>", 1)
+                    if out != src:
+                        open(fp, "w", encoding="utf-8").write(out)
+                        changed.append(os.path.relpath(fp, repo))
+
+    # 3) 已 LIVE 的语言若残留我们加的 noindex，撤掉（只认自己的标记，不动别人的）
+    for lang in sorted(set(c for c, v in state_doc.get("langs", {}).items()
+                           if v.get("state") == "ALL_LIVE")):
+        loc_dir = os.path.join(repo, lang)
+        if not os.path.isdir(loc_dir):
+            continue
+        for root, _dirs, files in os.walk(loc_dir):
+            for name in files:
+                if not HTML_RE.search(name):
+                    continue
+                fp = os.path.join(root, name)
+                src = open(fp, encoding="utf-8").read()
+                if NOINDEX_MARK not in src:
+                    continue
+                findings.append({"type": "STALE_NOINDEX", "file": os.path.relpath(fp, repo),
+                                 "detail": "已 LIVE 却仍带 langctl noindex"})
+                if apply:
+                    out = re.sub(r"[ \t]*<meta name=\"robots\" content=\"noindex\" %s>\n?" % re.escape(NOINDEX_MARK),
+                                 "", src)
+                    if out != src:
+                        open(fp, "w", encoding="utf-8").write(out)
+                        changed.append(os.path.relpath(fp, repo))
+
+    if verbose:
+        print("== langctl draft guard ==")
+        print("DRAFT %d 项: %s" % (len(draft), ", ".join(sorted(draft)) or "-"))
+        print("hreflang 簇 %d 项: %s" % (len(cluster), ", ".join(cluster)))
+        print("问题 %d 条 / 写盘 %d 个%s" % (len(findings), len(changed),
+                                         "" if apply else "（只诊断，加 --apply 才写盘）"))
+        for f in findings[:20]:
+            print("  %s: %s — %s" % (f["type"], f.get("file", "-"), f["detail"]))
+    return findings, changed
+
+
 # ---------------------------------------------------------------- 回读校验
 def verify(out_dir, verbose=True):
     """对生成产物做回读：结构可解析 + 键合法 + 占位符对齐。"""
@@ -507,6 +623,9 @@ def main(argv=None):
     ap.add_argument("--no-fix-placeholder", action="store_true")
     ap.add_argument("--ranking", action="store_true",
                     help="打印语言三表（site_order / live / current）并做一致性自检")
+    ap.add_argument("--draft-guard", action="store_true",
+                    help="DRAFT 兜底：独占 URL 补 noindex、hreflang 簇剔除 DRAFT")
+    ap.add_argument("--apply", action="store_true", help="配合 --draft-guard：实际写盘")
     args = ap.parse_args(argv)
 
     if args.ranking:
@@ -519,8 +638,14 @@ def main(argv=None):
     ranking_selfcheck(verbose=False)
 
     if args.audit or not (args.build or args.verify):
-        _, _, hard = audit(repo, report_path=args.json, states_path=args.states)
+        _, _, hard = audit(repo, report_path=args.json,
+                           states_path=args.states or (os.path.join(repo, "i18n", "lang_states.json")
+                                                       if args.draft_guard else None))
         rc = 1 if hard else 0
+    if args.draft_guard:
+        g, _changed = draft_guard(repo, states_path=args.states, apply=args.apply)
+        if any(f["type"] in ("DRAFT_IN_HREFLANG", "DRAFT_NO_NOINDEX", "STALE_NOINDEX") for f in g):
+            rc = 1
     if args.build:
         build(repo, os.path.abspath(args.build), fix_placeholder=not args.no_fix_placeholder)
     if args.verify:
