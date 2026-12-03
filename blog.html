@@ -134,15 +134,63 @@
 
   <div class="wrap">
     <div class="filter-bar" role="group" aria-label="按分类筛选笔记" data-i18n-aria="a11y.filterBar">
-      <button class="filter" data-filter="all" aria-pressed="true"><span data-i18n="filter.all">全部</span><span class="count">3</span></button>
-      <button class="filter" data-filter="fe" aria-pressed="false"><span data-i18n="cat.fe">前端</span><span class="count">2</span></button>
-      <button class="filter" data-filter="prod" aria-pressed="false"><span data-i18n="cat.prod">效率</span><span class="count">1</span></button>
+      <button class="filter" data-filter="all" aria-pressed="true"><span data-i18n="filter.all">全部</span><span class="count">6</span></button>
+      <button class="filter" data-filter="fe" aria-pressed="false"><span data-i18n="cat.fe">前端</span><span class="count">4</span></button>
+      <button class="filter" data-filter="prod" aria-pressed="false"><span data-i18n="cat.prod">效率</span><span class="count">2</span></button>
     </div>
 
     <ul class="post-list" id="postList">
+<li class="post-item" data-cat="fe">
+        <a class="card glow-card post-card reveal" data-tilt href="posts/i18n-audit.html">
+          <span class="idx" aria-hidden="true">01</span>
+          <span class="glare" aria-hidden="true"></span>
+          <div class="post-meta">
+            <span class="cat-chip" data-i18n="cat.fe">前端</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <time datetime="2026-12-03" data-i18n="p4.date">2026 年 12 月 3 日</time>
+            <span class="sep" aria-hidden="true">·</span>
+            <span class="read" data-i18n="p4.read">约 7 分钟</span>
+          </div>
+          <h2 data-i18n="p4.title">三十种语言没炸，靠的不是才华是校验</h2>
+          <p data-i18n="p4.desc">一个人维护三十种语言的静态站，真正的护城河不是翻译能力，而是一套能自己报错的校验器：键树、占位符、状态码，以及那 132 条我决定不修的通知。</p>
+          <span class="post-foot"><span data-i18n="readMore">阅读全文</span> <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+      </li>
+<li class="post-item" data-cat="fe">
+        <a class="card glow-card post-card reveal" data-tilt href="posts/hreflang-order.html">
+          <span class="idx" aria-hidden="true">02</span>
+          <span class="glare" aria-hidden="true"></span>
+          <div class="post-meta">
+            <span class="cat-chip" data-i18n="cat.fe">前端</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <time datetime="2026-12-01" data-i18n="p5.date">2026 年 12 月 1 日</time>
+            <span class="sep" aria-hidden="true">·</span>
+            <span class="read" data-i18n="p5.read">约 6 分钟</span>
+          </div>
+          <h2 data-i18n="p5.title">排序改一下，整站就变红了</h2>
+          <p data-i18n="p5.desc">把语言列表按使用人数重排，逻辑上更「合理」，结果 162 个语言包全部变化、缓存全失效。一次排序事故让我明白：顺序不是审美，是缓存契约。</p>
+          <span class="post-foot"><span data-i18n="readMore">阅读全文</span> <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+      </li>
+<li class="post-item" data-cat="fe">
+        <a class="card glow-card post-card reveal" data-tilt href="posts/language-rankings.html">
+          <span class="idx" aria-hidden="true">03</span>
+          <span class="glare" aria-hidden="true"></span>
+          <div class="post-meta">
+            <span class="cat-chip" data-i18n="cat.prod">效率</span>
+            <span class="sep" aria-hidden="true">·</span>
+            <time datetime="2026-11-29" data-i18n="p6.date">2026 年 11 月 29 日</time>
+            <span class="sep" aria-hidden="true">·</span>
+            <span class="read" data-i18n="p6.read">约 5 分钟</span>
+          </div>
+          <h2 data-i18n="p6.title">一百种语言的排行榜，只有前十名有官方数据</h2>
+          <p data-i18n="p6.desc">给站点排语言优先级，绕不开「哪种语言人多」。真去查就会发现：官方只公布前十，后面的数字都在互相抄。我最后给每一行都标了数据可信度。</p>
+          <span class="post-foot"><span data-i18n="readMore">阅读全文</span> <span class="arrow" aria-hidden="true">→</span></span>
+        </a>
+      </li>
             <li class="post-item" data-cat="fe">
         <a class="card glow-card post-card reveal" data-tilt href="posts/site-r6-optimization.html">
-          <span class="idx" aria-hidden="true">01</span>
+          <span class="idx" aria-hidden="true">04</span>
           <span class="glare" aria-hidden="true"></span>
           <div class="post-meta">
             <span class="cat-chip" data-i18n="cat.fe">前端</span>
@@ -158,7 +206,7 @@
       </li>
 <li class="post-item" data-cat="fe">
         <a class="card glow-card post-card reveal" data-tilt href="posts/handwritten-html.html">
-          <span class="idx" aria-hidden="true">02</span>
+          <span class="idx" aria-hidden="true">05</span>
           <span class="glare" aria-hidden="true"></span>
           <div class="post-meta">
             <span class="cat-chip" data-i18n="cat.fe">前端</span>
@@ -175,7 +223,7 @@
 
       <li class="post-item" data-cat="prod">
         <a class="card glow-card post-card reveal" data-tilt href="posts/three-habits.html">
-          <span class="idx" aria-hidden="true">03</span>
+          <span class="idx" aria-hidden="true">06</span>
           <span class="glare" aria-hidden="true"></span>
           <div class="post-meta">
             <span class="cat-chip" data-i18n="cat.prod">效率</span>
@@ -246,7 +294,7 @@ var LANGS=[
   {code:"th",native:"ไทย",sub:"Thai"}
 ];
 
-var I18N={"zh":{"theme":{"toDark":"切换到深色模式","toLight":"切换到浅色模式"},"a11y":{"close":"关闭","langBtn":"切换语言 / Switch language","themeToggle":"切换深浅色","langPanel":"选择语言 / Choose language","mainNav":"主导航","nav":"导航","toTop":"回到顶部","tocSidebar":"本页目录","tocDrawer":"文章目录","kbdPanel":"键盘快捷键","openMenu":"打开菜单","mobileMenu":"移动端菜单","closeMenu":"关闭菜单","copyWechat":"复制微信号","filterBar":"按分类筛选笔记"},"meta":{"title":"学习笔记与技术随笔：原生 Android、零依赖前端 · 王孙阳"},"skip":"跳到主要内容","ui":{"remember":"记住语言","rememberSub":"下次访问沿用当前语言","langTitle":"选择语言 / Language","langSwitched":"已切换为{lang}"},"nav":{"about":"关于","projects":"作品","stack":"技术栈","phil":"理念","journey":"轨迹","notes":"笔记","contact":"联系"},"page":{"eyebrow":"NOTES","title":"写下来，才真正学会","subtitle":"这里放我的学习笔记和技术随笔。不是教程，更像是给未来的自己留的备忘：做过什么、卡在哪里、后来怎么想通的。"},"filter":{"all":"全部"},"cat":{"fe":"前端","prod":"效率"},"p1":{"title":"为什么我用纯手写 HTML 做个人主页","desc":"用框架三分钟能搭出来的页面，我断断续续写了几个晚上。不是不会用工具，而是想把那些被框架藏起来的东西，亲手摸一遍。","date":"2026 年 11 月 8 日","read":"约 6 分钟"},"p2":{"title":"把重复的事交给工具：三个小习惯","desc":"效率提升往往不来自什么大动作，而是来自三个具体的判断：什么该省、什么绝不能省、以及怎么让工具替你记住规则。","date":"2026 年 10 月 21 日","read":"约 5 分钟"},"readMore":"阅读全文","empty":"这个分类下还没有笔记。","sub":{"title":"不定期更新","desc":"有想明白的事就写一篇，不追热点，不硬凑数量。","cta":"订阅更新","back":"回到主页"},"footer":{"line":"少一层抽象，就少一类 bug。","top":"回到顶部 ↑"},"p3":{"date":"2026 年 11 月 26 日","read":"约 7 分钟","title":"给站点做一轮减法：首屏、图标和弱网","desc":"不改设计也不加功能，只把三类开销按量级各砍一次：首屏不再靠隐藏正文防闪，分享图与图标砍掉一半体积，弱网下让缓存先说话。"}},"zh-TW":{"meta":{"title":"學習筆記與技術隨筆：原生 Android、零依賴前端 · 王孫陽"},"skip":"跳到主要內容","ui":{"remember":"記住語言","rememberSub":"下次造訪沿用目前語言","langTitle":"選擇語言 / Language","langSwitched":"已切換為{lang}"},"nav":{"about":"關於","projects":"作品","stack":"技術棧","phil":"理念","journey":"軌跡","notes":"筆記","contact":"聯繫"},"page":{"eyebrow":"NOTES","title":"寫下來，才真正學會","subtitle":"這裡放我的學習筆記和技術隨筆。不是教學，更像是給未來的自己留的備忘：做過什麼、卡在哪裡、後來怎麼想通的。"},"filter":{"all":"全部"},"cat":{"fe":"前端","prod":"效率"},"p1":{"title":"為什麼我用純手寫 HTML 做個人主頁","desc":"用框架三分鐘能搭出來的頁面，我斷斷續續寫了幾個晚上。不是不會用工具，而是想把那些被框架藏起來的東西，親手摸一遍。","date":"2026 年 11 月 8 日","read":"約 6 分鐘"},"p2":{"title":"把重複的事交給工具：三個小習慣","desc":"效率提升往往不來自什麼大動作，而是來自三個具體的判斷：什麼該省、什麼絕不能省、以及怎麼讓工具替你記住規則。","date":"2026 年 10 月 21 日","read":"約 5 分鐘"},"readMore":"閱讀全文","empty":"這個分類下還沒有筆記。","sub":{"title":"不定期更新","desc":"有想明白的事就寫一篇，不追熱點，不硬湊數量。","cta":"訂閱更新","back":"回到主頁"},"footer":{"line":"少一層抽象，就少一類 bug。","top":"回到頂部 ↑"},"p3":{"date":"2026 年 11 月 26 日","read":"約 7 分鐘","title":"給站點做一輪減法：首屏、圖標和弱網","desc":"不改設計也不加功能，只把三類開銷按量級各砍一次：首屏不再靠隱藏正文防閃，分享圖與圖標砍掉一半體積，弱網下讓緩存先說話。"}},"en":{"theme":{"toDark":"Switch to dark mode","toLight":"Switch to light mode"},"a11y":{"close":"Close","langBtn":"Switch language","themeToggle":"Toggle dark / light theme","langPanel":"Choose language","mainNav":"Main navigation","nav":"Navigation","toTop":"Back to top","tocSidebar":"On this page","tocDrawer":"Table of contents","kbdPanel":"Keyboard shortcuts","openMenu":"Open menu","mobileMenu":"Mobile menu","closeMenu":"Close menu","copyWechat":"Copy WeChat ID","filterBar":"Filter notes by category"},"meta":{"title":"Notes and tech essays: native Android, zero-dependency frontend · Wang Sunyang"},"skip":"Skip to content","ui":{"remember":"Remember language","rememberSub":"Use this language on your next visit","langTitle":"Choose language / Language","langSwitched":"Switched to {lang}"},"nav":{"about":"About","projects":"Projects","stack":"Stack","phil":"Philosophy","journey":"Journey","notes":"Notes","contact":"Contact"},"page":{"eyebrow":"NOTES","title":"Write it down, then you really learn","subtitle":"My study notes and technical essays. Not tutorials — more like memos for my future self: what I did, where I got stuck, and how I eventually figured it out."},"filter":{"all":"All"},"cat":{"fe":"Frontend","prod":"Productivity"},"p1":{"title":"Why I hand-wrote my homepage in plain HTML","desc":"A page a framework can scaffold in three minutes took me several scattered evenings. Not because I can't use tools, but because I wanted to feel the things frameworks hide away.","date":"Nov 8, 2026","read":"~6 min"},"p2":{"title":"Hand repetitive work to tools: three small habits","desc":"Real efficiency rarely comes from a big move. It comes from three concrete calls: what to skip, what never to skip, and how to make tools remember your rules.","date":"Oct 21, 2026","read":"~5 min"},"readMore":"Read more","empty":"No notes in this category yet.","sub":{"title":"Updates, occasionally","desc":"I write one when I've actually figured something out — no hot takes, no padding the count.","cta":"Subscribe","back":"Back to home"},"footer":{"line":"One fewer layer of abstraction, one fewer bug.","top":"Back to top ↑"},"p3":{"date":"Nov 26, 2026","read":"~7 min","title":"A round of subtraction: first paint, icons and weak networks","desc":"No redesign and no new features — three costs trimmed in order of size: stop hiding the body to avoid a flash, halve the share card and icons, and let the cache answer first on weak networks."}}};
+var I18N={"zh":{"theme":{"toDark":"切换到深色模式","toLight":"切换到浅色模式"},"a11y":{"close":"关闭","langBtn":"切换语言 / Switch language","themeToggle":"切换深浅色","langPanel":"选择语言 / Choose language","mainNav":"主导航","nav":"导航","toTop":"回到顶部","tocSidebar":"本页目录","tocDrawer":"文章目录","kbdPanel":"键盘快捷键","openMenu":"打开菜单","mobileMenu":"移动端菜单","closeMenu":"关闭菜单","copyWechat":"复制微信号","filterBar":"按分类筛选笔记"},"meta":{"title":"学习笔记与技术随笔：原生 Android、零依赖前端 · 王孙阳"},"skip":"跳到主要内容","ui":{"remember":"记住语言","rememberSub":"下次访问沿用当前语言","langTitle":"选择语言 / Language","langSwitched":"已切换为{lang}"},"nav":{"about":"关于","projects":"作品","stack":"技术栈","phil":"理念","journey":"轨迹","notes":"笔记","contact":"联系"},"page":{"eyebrow":"NOTES","title":"写下来，才真正学会","subtitle":"这里放我的学习笔记和技术随笔。不是教程，更像是给未来的自己留的备忘：做过什么、卡在哪里、后来怎么想通的。"},"filter":{"all":"全部"},"cat":{"fe":"前端","prod":"效率"},"p1":{"title":"为什么我用纯手写 HTML 做个人主页","desc":"用框架三分钟能搭出来的页面，我断断续续写了几个晚上。不是不会用工具，而是想把那些被框架藏起来的东西，亲手摸一遍。","date":"2026 年 11 月 8 日","read":"约 6 分钟"},"p2":{"title":"把重复的事交给工具：三个小习惯","desc":"效率提升往往不来自什么大动作，而是来自三个具体的判断：什么该省、什么绝不能省、以及怎么让工具替你记住规则。","date":"2026 年 10 月 21 日","read":"约 5 分钟"},"readMore":"阅读全文","empty":"这个分类下还没有笔记。","sub":{"title":"不定期更新","desc":"有想明白的事就写一篇，不追热点，不硬凑数量。","cta":"订阅更新","back":"回到主页"},"footer":{"line":"少一层抽象，就少一类 bug。","top":"回到顶部 ↑"},"p3":{"date":"2026 年 11 月 26 日","read":"约 7 分钟","title":"给站点做一轮减法：首屏、图标和弱网","desc":"不改设计也不加功能，只把三类开销按量级各砍一次：首屏不再靠隐藏正文防闪，分享图与图标砍掉一半体积，弱网下让缓存先说话。"},"p4":{"title":"三十种语言没炸，靠的不是才华是校验","desc":"一个人维护三十种语言的静态站，真正的护城河不是翻译能力，而是一套能自己报错的校验器：键树、占位符、状态码，以及那 132 条我决定不修的通知。","date":"2026 年 12 月 3 日","read":"约 7 分钟"},"p5":{"title":"排序改一下，整站就变红了","desc":"把语言列表按使用人数重排，逻辑上更「合理」，结果 162 个语言包全部变化、缓存全失效。一次排序事故让我明白：顺序不是审美，是缓存契约。","date":"2026 年 12 月 1 日","read":"约 6 分钟"},"p6":{"title":"一百种语言的排行榜，只有前十名有官方数据","desc":"给站点排语言优先级，绕不开「哪种语言人多」。真去查就会发现：官方只公布前十，后面的数字都在互相抄。我最后给每一行都标了数据可信度。","date":"2026 年 11 月 29 日","read":"约 5 分钟"}},"zh-TW":{"meta":{"title":"學習筆記與技術隨筆：原生 Android、零依賴前端 · 王孫陽"},"skip":"跳到主要內容","ui":{"remember":"記住語言","rememberSub":"下次造訪沿用目前語言","langTitle":"選擇語言 / Language","langSwitched":"已切換為{lang}"},"nav":{"about":"關於","projects":"作品","stack":"技術棧","phil":"理念","journey":"軌跡","notes":"筆記","contact":"聯繫"},"page":{"eyebrow":"NOTES","title":"寫下來，才真正學會","subtitle":"這裡放我的學習筆記和技術隨筆。不是教學，更像是給未來的自己留的備忘：做過什麼、卡在哪裡、後來怎麼想通的。"},"filter":{"all":"全部"},"cat":{"fe":"前端","prod":"效率"},"p1":{"title":"為什麼我用純手寫 HTML 做個人主頁","desc":"用框架三分鐘能搭出來的頁面，我斷斷續續寫了幾個晚上。不是不會用工具，而是想把那些被框架藏起來的東西，親手摸一遍。","date":"2026 年 11 月 8 日","read":"約 6 分鐘"},"p2":{"title":"把重複的事交給工具：三個小習慣","desc":"效率提升往往不來自什麼大動作，而是來自三個具體的判斷：什麼該省、什麼絕不能省、以及怎麼讓工具替你記住規則。","date":"2026 年 10 月 21 日","read":"約 5 分鐘"},"readMore":"閱讀全文","empty":"這個分類下還沒有筆記。","sub":{"title":"不定期更新","desc":"有想明白的事就寫一篇，不追熱點，不硬湊數量。","cta":"訂閱更新","back":"回到主頁"},"footer":{"line":"少一層抽象，就少一類 bug。","top":"回到頂部 ↑"},"p3":{"date":"2026 年 11 月 26 日","read":"約 7 分鐘","title":"給站點做一輪減法：首屏、圖標和弱網","desc":"不改設計也不加功能，只把三類開銷按量級各砍一次：首屏不再靠隱藏正文防閃，分享圖與圖標砍掉一半體積，弱網下讓緩存先說話。"},"p4":{"title":"三十種語言沒炸，靠的不是才華是校驗","desc":"一個人維護三十種語言的靜態站，真正的護城河不是翻譯能力，而是一套能自己報錯的校驗器：鍵樹、佔位符、狀態碼，以及那 132 條我決定不修的通知。","date":"2026 年 12 月 3 日","read":"約 7 分鐘"},"p5":{"title":"排序改一下，整站就變紅了","desc":"把語言列表按使用人數重排，邏輯上更「合理」，結果 162 個語言包全部變化、快取全失效。一次排序事故讓我明白：順序不是審美，是快取契約。","date":"2026 年 12 月 1 日","read":"約 6 分鐘"},"p6":{"title":"一百種語言的排行榜，只有前十名有官方資料","desc":"給站點排語言優先順序，繞不開「哪種語言人多」。真去查就會發現：官方只公佈前十，後面的數字都在互相抄。我最後給每一行都標了資料可信度。","date":"2026 年 11 月 29 日","read":"約 5 分鐘"}},"en":{"theme":{"toDark":"Switch to dark mode","toLight":"Switch to light mode"},"a11y":{"close":"Close","langBtn":"Switch language","themeToggle":"Toggle dark / light theme","langPanel":"Choose language","mainNav":"Main navigation","nav":"Navigation","toTop":"Back to top","tocSidebar":"On this page","tocDrawer":"Table of contents","kbdPanel":"Keyboard shortcuts","openMenu":"Open menu","mobileMenu":"Mobile menu","closeMenu":"Close menu","copyWechat":"Copy WeChat ID","filterBar":"Filter notes by category"},"meta":{"title":"Notes and tech essays: native Android, zero-dependency frontend · Wang Sunyang"},"skip":"Skip to content","ui":{"remember":"Remember language","rememberSub":"Use this language on your next visit","langTitle":"Choose language / Language","langSwitched":"Switched to {lang}"},"nav":{"about":"About","projects":"Projects","stack":"Stack","phil":"Philosophy","journey":"Journey","notes":"Notes","contact":"Contact"},"page":{"eyebrow":"NOTES","title":"Write it down, then you really learn","subtitle":"My study notes and technical essays. Not tutorials — more like memos for my future self: what I did, where I got stuck, and how I eventually figured it out."},"filter":{"all":"All"},"cat":{"fe":"Frontend","prod":"Productivity"},"p1":{"title":"Why I hand-wrote my homepage in plain HTML","desc":"A page a framework can scaffold in three minutes took me several scattered evenings. Not because I can't use tools, but because I wanted to feel the things frameworks hide away.","date":"Nov 8, 2026","read":"~6 min"},"p2":{"title":"Hand repetitive work to tools: three small habits","desc":"Real efficiency rarely comes from a big move. It comes from three concrete calls: what to skip, what never to skip, and how to make tools remember your rules.","date":"Oct 21, 2026","read":"~5 min"},"readMore":"Read more","empty":"No notes in this category yet.","sub":{"title":"Updates, occasionally","desc":"I write one when I've actually figured something out — no hot takes, no padding the count.","cta":"Subscribe","back":"Back to home"},"footer":{"line":"One fewer layer of abstraction, one fewer bug.","top":"Back to top ↑"},"p3":{"date":"Nov 26, 2026","read":"~7 min","title":"A round of subtraction: first paint, icons and weak networks","desc":"No redesign and no new features — three costs trimmed in order of size: stop hiding the body to avoid a flash, halve the share card and icons, and let the cache answer first on weak networks."},"p4":{"title":"Thirty Languages Didn't Break Because of Checks, Not Talent","desc":"Maintaining a thirty-language static site alone is less about translation skill than about a validator that reports its own failures: key trees, placeholders, exit codes, and the 132 warnings I chose not to fix.","date":"Dec 3, 2026","read":"~7 min"},"p5":{"title":"I Reordered a List and the Whole Site Turned Red","desc":"Reordering the language list by speaker count looked like an improvement. It changed all 162 language packs and invalidated every cache. Order is not taste; it is a cache contract.","date":"Dec 1, 2026","read":"~6 min"},"p6":{"title":"A Hundred-Language Ranking Where Only the Top Ten Is Official","desc":"Prioritizing languages on a site means asking how many people speak them. Look it up and you find the official list stops at ten, and everything below is copied from everything else. So I labelled confidence per row.","date":"Nov 29, 2026","read":"~5 min"}}};
 
 /* ============================================================
    i18n runtime
@@ -302,7 +350,8 @@ function __renderLang(code){
   rootEl.setAttribute("lang",langAttrOf(code));
   rootEl.setAttribute("dir", langDirOf(code));
   document.querySelectorAll("[data-i18n]").forEach(function(el){
-    var v=getPath(lang,el.getAttribute("data-i18n"));
+    var __k=el.getAttribute("data-i18n"),v=getPath(lang,__k);
+    if(v===undefined && lang!==I18N.en) v=getPath(I18N.en,__k);
     if(v!==undefined) el.textContent=v;
   });
   document.getElementById("langLabel").textContent=(LANGS.filter(function(l){return l.code===code;})[0]||{}).native||code;

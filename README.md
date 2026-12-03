@@ -49,6 +49,9 @@ Edit a file, `git push`, GitHub Pages publishes it.
 | `posts/handwritten-html.html` | Note 1 | "Why I build my personal site in hand-written HTML", 2026-11-08 |
 | `posts/three-habits.html` | Note 2 | "Hand the repetitive work to tools: three small habits", 2026-10-21 |
 | `posts/site-r6-optimization.html` | Note 3 | "A round of subtraction: first paint, icons and weak networks", 2026-11-26 |
+| `posts/language-rankings.html` | Note 4 | "A hundred-language ranking where only the top ten is official", 2026-11-29 |
+| `posts/hreflang-order.html` | Note 5 | "I reordered a list and the whole site turned red", 2026-12-01 |
+| `posts/i18n-audit.html` | Note 6 | "Thirty languages did not break because of checks, not talent", 2026-12-03 |
 | `docs/notes-guide.md` | Maintenance doc | Full steps for adding a post, changing categories, wiring prev/next, adding dictionary entries |
 | `i18n/` | On-demand language packs | Five page directories x 27 languages = 135 JS files, injected only when that language is picked |
 | `feed.xml` | RSS 2.0 feed | Every post, with author, date and body excerpt |
@@ -200,6 +203,46 @@ Three steps, no build:
 Language counts in the copy are not hard-coded: the projects card and the stats block read
 `LANGS.length` at runtime (`{n}` placeholder + `syncLangUI()`), so adding a language never requires
 hunting for numbers in prose.
+
+### Language state machine and packet generator
+
+`tools/langctl.py` keeps the 162 external packets (6 pages × 27 languages) in a checkable state.
+It never writes translations: it only validates, normalises and rebuilds structure.
+
+```bash
+python3 tools/langctl.py --audit                        # validate + refresh i18n/lang_states.json
+python3 tools/langctl.py --audit --json /tmp/a.json      # keep a machine-readable report
+python3 tools/langctl.py --build /tmp/out               # rebuild all packets (idempotent)
+python3 tools/langctl.py --verify /tmp/out               # read back the build, fail on any error
+```
+
+The key tree comes from the inline `I18N.zh` of each page — that is the single authority. A packet may
+define fewer keys than `zh` (the runtime fills the rest), but every key it does define must be valid:
+
+| Verdict | Meaning |
+| --- | --- |
+| `PLACEHOLDER` | `{n}`-style tokens differ from the base string — this breaks rendered counts |
+| `ORPHAN_KEY` | key exists in the packet but neither in `zh` nor among keys the page reads via `getPath()` |
+| `EMPTY` | present but blank, which silently suppresses the English fallback |
+| `LANG_TAG` | the tag inside `__I18N_PUSH__("…")` disagrees with the file name |
+| `SAME_AS_EN` | soft: value is byte-identical to English (usually a proper noun, worth a look) |
+
+`--build` preserves each packet's own key order, so rebuilding an untouched tree produces a
+byte-identical result — a non-empty diff means a real defect, not formatting noise.
+
+`i18n/lang_states.json` records, per language and page, the coverage ratio and a `LIVE`/`DRAFT`
+verdict (`LIVE` requires zero hard errors and at least 40% key coverage). It is the single source of
+truth for later scaling: a `DRAFT` page must stay out of hreflang clusters and sitemaps.
+
+Runtime readback, independent of the static checks:
+
+```bash
+NODE_PATH=<deps>/node_modules node tools/lang_smoke.js
+```
+
+It loads every page once in JSDOM, injects each packet, re-renders, and asserts no uncaught error,
+correct `lang`/`dir`, that every declared `data-i18n` key actually reaches the DOM, and that no
+`U+FFFD` replacement characters appear (162 runs × 5 checks).
 
 ## Local preview
 

@@ -1,0 +1,2364 @@
+{
+  "schema": 1,
+  "base_lang": "zh",
+  "pivot_lang": "en",
+  "cover_min": 0.4,
+  "hard_errors": [
+    "FILE_MISSING",
+    "PARSE",
+    "LANG_TAG",
+    "PLACEHOLDER",
+    "ORPHAN_KEY",
+    "EMPTY"
+  ],
+  "soft_warnings": [
+    "SAME_AS_EN",
+    "LOW_COVERAGE"
+  ],
+  "pages": [
+    "index",
+    "blog",
+    "notfound",
+    "posts/handwritten-html",
+    "posts/site-r6-optimization",
+    "posts/three-habits"
+  ],
+  "langs": {
+    "ar": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "bn": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "cs": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "de": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "el": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "es": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "fa": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "fr": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "he": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "hi": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "id": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "it": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "ja": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "ko": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "ms": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "nl": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "pl": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "pt": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "ro": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "ru": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "sv": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "th": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "tl": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "tr": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "uk": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "ur": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    },
+    "vi": {
+      "state": "ALL_LIVE",
+      "live_pages": [
+        "index",
+        "blog",
+        "notfound",
+        "posts/handwritten-html",
+        "posts/site-r6-optimization",
+        "posts/three-habits"
+      ],
+      "draft_pages": []
+    }
+  },
+  "detail": {
+    "ar": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "6 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 6
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      }
+    },
+    "bn": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "11 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 11
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "2 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 2
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "8 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 8
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "3 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 3
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "8 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 8
+      }
+    },
+    "cs": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "12 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 12
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "2 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 2
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "8 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 8
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "3 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 3
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "8 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 8
+      }
+    },
+    "de": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "9 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 9
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "2 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 2
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      }
+    },
+    "el": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "12 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 12
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "2 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 2
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "8 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 8
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "3 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 3
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "8 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 8
+      }
+    },
+    "es": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "8 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 8
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "4 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 4
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "2 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 2
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "2 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 2
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      }
+    },
+    "fa": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "10 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 10
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "3 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 3
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "4 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 4
+      }
+    },
+    "fr": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "11 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 11
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "7 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 7
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "3 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 3
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "3 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 3
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "2 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 2
+      }
+    },
+    "he": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "11 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 11
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "3 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 3
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "4 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 4
+      }
+    },
+    "hi": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "6 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 6
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      }
+    },
+    "id": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "11 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 11
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "2 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 2
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      }
+    },
+    "it": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "10 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 10
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "4 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 4
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "2 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 2
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "2 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 2
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      }
+    },
+    "ja": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "11 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 11
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      }
+    },
+    "ko": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "10 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 10
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      }
+    },
+    "ms": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "12 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 12
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "2 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 2
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "8 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 8
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "3 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 3
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "8 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 8
+      }
+    },
+    "nl": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "11 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 11
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "5 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 5
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "2 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 2
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "2 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 2
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      }
+    },
+    "pl": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "9 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 9
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "4 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 4
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "2 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 2
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "2 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 2
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      }
+    },
+    "pt": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "8 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 8
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "4 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 4
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "2 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 2
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "2 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 2
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      }
+    },
+    "ro": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "13 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 13
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "3 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 3
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "8 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 8
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "3 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 3
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "8 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 8
+      }
+    },
+    "ru": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "6 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 6
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      }
+    },
+    "sv": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "12 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 12
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "2 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 2
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "8 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 8
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "3 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 3
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "8 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 8
+      }
+    },
+    "th": {
+      "index": {
+        "cover": 0.8684,
+        "hit": 99,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "6 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 6
+      },
+      "blog": {
+        "cover": 0.7321,
+        "hit": 41,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6667,
+        "hit": 30,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.6364,
+        "hit": 28,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      }
+    },
+    "tl": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "14 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 14
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "2 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 2
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "8 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 8
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "3 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 3
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "8 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 8
+      }
+    },
+    "tr": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "9 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 9
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "2 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 2
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      }
+    },
+    "uk": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "6 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 6
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      }
+    },
+    "ur": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "11 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 11
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "8 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 8
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "2 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 2
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "8 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 8
+      }
+    },
+    "vi": {
+      "index": {
+        "cover": 0.8509,
+        "hit": 97,
+        "total": 114,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "11 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 11
+      },
+      "blog": {
+        "cover": 0.625,
+        "hit": 35,
+        "total": 56,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "2 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 2
+      },
+      "notfound": {
+        "cover": 0.4444,
+        "hit": 12,
+        "total": 27,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/handwritten-html": {
+        "cover": 0.6444,
+        "hit": 29,
+        "total": 45,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/site-r6-optimization": {
+        "cover": 0.5682,
+        "hit": 25,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [
+          {
+            "type": "SAME_AS_EN",
+            "detail": "1 个键与 en 同形"
+          }
+        ],
+        "same_as_en": 1
+      },
+      "posts/three-habits": {
+        "cover": 0.6591,
+        "hit": 29,
+        "total": 44,
+        "state": "LIVE",
+        "issues": [],
+        "same_as_en": 0
+      }
+    }
+  }
+}

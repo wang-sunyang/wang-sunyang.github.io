@@ -5,8 +5,35 @@
     <link>https://wang-sunyang.github.io/</link>
     <description>原生 Android、零依赖构建链、AI Agent 权限闸门。少一层抽象，就少一类 bug。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 26 Nov 2026 10:00:00 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:00:00 +0800</lastBuildDate>
     <atom:link href="https://wang-sunyang.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>三十种语言没炸，靠的不是才华是校验</title>
+      <link>https://wang-sunyang.github.io/posts/i18n-audit.html</link>
+      <guid isPermaLink="true">https://wang-sunyang.github.io/posts/i18n-audit.html</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
+      <author>3383927177@qq.com (王孙阳)</author>
+      <description>一个人维护三十种语言的静态站，真正的护城河不是翻译能力，而是一套能自己报错的校验器：键树、占位符、状态码，以及那 132 条我决定不修的通知。</description>
+      <content:encoded><![CDATA[<p>一个人维护三十种语言的静态站，真正的护城河不是翻译能力，而是一套能自己报错的校验器：键树、占位符、状态码，以及那 132 条我决定不修的通知。</p><p>硬错误零条、软警告 132 条。真正让三十种语言两年没出事的，不是翻译能力，而是每个可能出错的地方都有一个会自己报错的检查：键树、占位符、退出码、逐字节 diff。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>排序改一下，整站就变红了</title>
+      <link>https://wang-sunyang.github.io/posts/hreflang-order.html</link>
+      <guid isPermaLink="true">https://wang-sunyang.github.io/posts/hreflang-order.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+      <author>3383927177@qq.com (王孙阳)</author>
+      <description>把语言列表按使用人数重排，逻辑上更「合理」，结果 162 个语言包全部变化、缓存全失效。一次排序事故让我明白：顺序不是审美，是缓存契约。</description>
+      <content:encoded><![CDATA[<p>把语言列表按使用人数重排，逻辑上更「合理」，结果 162 个语言包全部变化、缓存全失效。一次排序事故让我明白：顺序不是审美，是缓存契约。</p><p>把语言列表按使用人数重排，逻辑更合理，结果 162 个语言包全部变化、缓存全部失效。顺序不是审美，是缓存契约——SITE_ORDER 从此只允许追加。</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>一百种语言的排行榜，只有前十名有官方数据</title>
+      <link>https://wang-sunyang.github.io/posts/language-rankings.html</link>
+      <guid isPermaLink="true">https://wang-sunyang.github.io/posts/language-rankings.html</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0800</pubDate>
+      <author>3383927177@qq.com (王孙阳)</author>
+      <description>给站点排语言优先级，绕不开「哪种语言人多」。真去查就会发现：官方只公布前十，后面的数字都在互相抄。我最后给每一行都标了数据可信度。</description>
+      <content:encoded><![CDATA[<p>给站点排语言优先级，绕不开「哪种语言人多」。真去查就会发现：官方只公布前十，后面的数字都在互相抄。我最后给每一行都标了数据可信度。</p><p>官方榜单只肯为前十名负责，后面的数字都在互相抄。我把数据拆成三档可信度写进 JSON：排序可以粗略，标注必须精确。</p>]]></content:encoded>
+    </item>
     <item>
       <title>给站点做一轮减法：首屏、图标和弱网</title>
       <link>https://wang-sunyang.github.io/posts/site-r6-optimization.html</link>

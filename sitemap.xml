@@ -90,4 +90,58 @@
     <priority>0.6</priority>
     <changefreq>yearly</changefreq>
   </url>
+  <url>
+    <loc>https://wang-sunyang.github.io/posts/i18n-audit.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wang-sunyang.github.io/en/posts/i18n-audit.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wang-sunyang.github.io/posts/i18n-audit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wang-sunyang.github.io/posts/i18n-audit.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
+    <loc>https://wang-sunyang.github.io/en/posts/i18n-audit.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wang-sunyang.github.io/en/posts/i18n-audit.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wang-sunyang.github.io/posts/i18n-audit.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wang-sunyang.github.io/posts/i18n-audit.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
+    <loc>https://wang-sunyang.github.io/posts/hreflang-order.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wang-sunyang.github.io/en/posts/hreflang-order.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wang-sunyang.github.io/posts/hreflang-order.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wang-sunyang.github.io/posts/hreflang-order.html"/>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
+    <loc>https://wang-sunyang.github.io/en/posts/hreflang-order.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wang-sunyang.github.io/en/posts/hreflang-order.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wang-sunyang.github.io/posts/hreflang-order.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wang-sunyang.github.io/posts/hreflang-order.html"/>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
+    <loc>https://wang-sunyang.github.io/posts/language-rankings.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wang-sunyang.github.io/en/posts/language-rankings.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wang-sunyang.github.io/posts/language-rankings.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wang-sunyang.github.io/posts/language-rankings.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
+    <loc>https://wang-sunyang.github.io/en/posts/language-rankings.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://wang-sunyang.github.io/en/posts/language-rankings.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://wang-sunyang.github.io/posts/language-rankings.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://wang-sunyang.github.io/posts/language-rankings.html"/>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.6</priority>
+    <changefreq>yearly</changefreq>
+  </url>
 </urlset>

@@ -6,7 +6,7 @@
  *   4. 离线兜底回退到已缓存的首页或 404 页，不做伪造响应。
  * 所有 cache.add 逐个 catch，单个 404 不会让整次 install 失败。
  */
-var VERSION = "v20261127";
+var VERSION = "v20261203";
 var CORE = "wsy-core-" + VERSION;
 var RUNTIME = "wsy-rt-" + VERSION;
 
@@ -18,6 +18,9 @@ var PRECACHE = [
   "./posts/handwritten-html.html",
   "./posts/site-r6-optimization.html",
   "./posts/three-habits.html",
+  "./posts/i18n-audit.html",
+  "./posts/hreflang-order.html",
+  "./posts/language-rankings.html",
   "./assets/post.css",
   "./en/",
   "./en/index.html",
