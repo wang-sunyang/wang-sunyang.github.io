@@ -51,14 +51,14 @@
 | `posts/hreflang-order.html` | 第 5 篇笔记 | 《排序改一下，整站就变红了》，2026-12-01 |
 | `posts/i18n-audit.html` | 第 6 篇笔记 | 《三十种语言没炸，靠的不是才华是校验》，2026-12-03 |
 | `docs/notes-guide.md` | 维护文档 | 加新文章、改分类、接上一篇/下一篇、补词条的全流程 |
-| `i18n/` | 外链语言包 | 5 个页面对应 5 个子目录 × 27 种语言 = 135 个 js，选中语言时才注入 |
+| `i18n/` | 外链语言包 | 6 个页面单元 × 27 种语言 = 162 个 js，选中语言时才注入 |
 | `feed.xml` | RSS 2.0 订阅源 | 收录全部文章，含作者、日期与正文摘要 |
 | `sitemap.xml`、`robots.txt` | 抓取入口 | sitemap 列 4 个可索引页面；robots 允许全站、屏蔽 404、声明 sitemap |
 | `site.webmanifest`、`favicon-192.png`、`favicon-512.webp`、`og-cover.jpg` | 站点级资产 | manifest 提供 PWA 图标（192/512）；`og-cover.jpg` 是 1200×630 分享卡片图（PNG 原图仍在仓库，但页面已不再引用） |
 | `favicon.svg`、`favicon-16.png`、`favicon-32.png`、`favicon-512.png`、`apple-touch-icon.png` | 图标 | SVG 给现代浏览器，PNG 兜底老浏览器与 iOS 主屏 |
 | `favicon-192.webp`、`favicon-512.webp`、`apple-touch-icon.webp` | WebP 图标派生 | 每页 `<link rel="icon">` 追加引用，体积比 PNG 小一个数量级，PNG 保留为兜底 |
 
-五个 HTML 文件加起来约 350 KB（内联词典外链化后从 810 KB 降下来），再加 135 个按需加载的语言包、站点级资产和文档。没有 `package.json`、没有 `node_modules`、没有构建产物——克隆下来，仓库本身就是线上站点。
+五个 HTML 文件加起来约 350 KB（内联词典外链化后从 810 KB 降下来），再加 162 个按需加载的语言包、站点级资产和文档。没有 `package.json`、没有 `node_modules`、没有构建产物——克隆下来，仓库本身就是线上站点。
 
 ## 页面一览
 

@@ -53,7 +53,7 @@ Edit a file, `git push`, GitHub Pages publishes it.
 | `posts/hreflang-order.html` | Note 5 | "I reordered a list and the whole site turned red", 2026-12-01 |
 | `posts/i18n-audit.html` | Note 6 | "Thirty languages did not break because of checks, not talent", 2026-12-03 |
 | `docs/notes-guide.md` | Maintenance doc | Full steps for adding a post, changing categories, wiring prev/next, adding dictionary entries |
-| `i18n/` | On-demand language packs | Five page directories x 27 languages = 135 JS files, injected only when that language is picked |
+| `i18n/` | On-demand language packs | Six page units x 27 languages = 162 JS files, injected only when that language is picked |
 | `feed.xml` | RSS 2.0 feed | Every post, with author, date and body excerpt |
 | `sitemap.xml`, `robots.txt` | Crawl entry points | sitemap lists the 4 indexable pages; robots allows the site, blocks 404 and declares the sitemap |
 | `site.webmanifest`, `favicon-192.png`, `favicon-512.webp`, `og-cover.jpg` | Site-level assets | manifest supplies the 192/512 PWA icons; `og-cover.jpg` is the 1200x630 share card (the PNG original is still in the repo but no longer referenced) |
@@ -61,7 +61,7 @@ Edit a file, `git push`, GitHub Pages publishes it.
 | `favicon-192.webp`, `favicon-512.webp`, `apple-touch-icon.webp` | WebP icon derivatives | Extra `<link rel="icon">` entries on every page; an order of magnitude smaller than the PNGs, which stay as fallbacks |
 
 Five HTML files, about 350 KB in total (down from 810 KB once the dictionaries moved off-page),
-plus 135 on-demand language packs, site-level assets and docs. No `package.json`, no
+plus 162 on-demand language packs, site-level assets and docs. No `package.json`, no
 `node_modules`, no build output — clone it and the repository *is* the published site.
 
 ## Pages
